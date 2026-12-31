@@ -23,7 +23,7 @@ On Hermes, keep a checkout at `/opt/data/profiles/zeus/typst-extras`.
 
 ## Compile
 
-Always set `--root` to the checkout so root-relative paths such as `/templates/label-sheet.typ` and `/examples/meal-labels/assets/drumstick.png` resolve. Point `--package-path` at the vendored packages so compiles do not need the network.
+Always set `--root` to the checkout so root-relative paths such as `/templates/label-sheet.typ` and `/examples/meal-labels/assets/chicken.svg` resolve. Point `--package-path` at the vendored packages so compiles do not need the network.
 
 ```sh
 ROOT=/opt/data/profiles/zeus/typst-extras
@@ -59,7 +59,7 @@ Write job files under the agent workspace, not back into the checkout, unless yo
 | --- | --- |
 | `text` | Label text. Newlines are allowed. |
 | `fill` | Rounded box colour, e.g. `#FFFD78`. Default `#FFFD78`. Use `#D9D9D9` for the grey leftover style. |
-| `mark` | `qr:payload`, a root-relative image path such as `/examples/meal-labels/assets/drumstick.png`, or `stack:path1\|path2` |
+| `mark` | `qr:payload`, a root-relative image path such as `/examples/meal-labels/assets/chicken.svg`, or `stack:path1\|path2` |
 | `font` | Optional font name |
 | `text_color` | Optional text colour |
 | `text_size` | Optional size in pt |
