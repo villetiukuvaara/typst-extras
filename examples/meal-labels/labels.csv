@@ -1,0 +1,41 @@
+text,fill,mark
+"Butter
+Chicken",#FFFD78,/examples/meal-labels/assets/qr-butter-chicken.png
+"Sweet-Sour
+Pork Roast",#FFFD78,/examples/meal-labels/assets/drumstick.png
+"Chicken
+Waikiki
+Beach",#FFFD78,/examples/meal-labels/assets/drumstick.png
+"Festive
+Turkey",#FFFD78,/examples/meal-labels/assets/drumstick.png
+"Jamaican
+Jerk Chicken
+Sandwiches",#FFFD78,/examples/meal-labels/assets/drumstick.png
+"Chicken
+Fajitas",#FFFD78,/examples/meal-labels/assets/drumstick.png
+"Gemüse-
+Hirse-Eintopf
+mit Hänchen",#FFFD78,/examples/meal-labels/assets/qr-gemuese-eintopf.png
+"Knüsper-
+Hänchen mit
+Süßkartoffel-
+Sticks",#FFFD78,/examples/meal-labels/assets/qr-knuesper-haenchen.png
+"Orzo Pasta
+with Chicken
+and Pesto",#FFFD78,/examples/meal-labels/assets/qr-orzo-pasta.png
+,#FFFD78,/examples/meal-labels/assets/drumstick.png
+,#FFFD78,/examples/meal-labels/assets/drumstick.png
+,#FFFD78,/examples/meal-labels/assets/drumstick.png
+,#FFFD78,/examples/meal-labels/assets/drumstick.png
+,#FFFD78,/examples/meal-labels/assets/drumstick.png
+,#FFFD78,/examples/meal-labels/assets/drumstick.png
+,#FFFD78,/examples/meal-labels/assets/drumstick.png
+,#FFFD78,/examples/meal-labels/assets/drumstick.png
+,#FFFD78,/examples/meal-labels/assets/drumstick.png
+"Leftover
+Casserole",#D9D9D9,stack:/examples/meal-labels/assets/drumstick.png|/examples/meal-labels/assets/fish.png
+,#D9D9D9,stack:/examples/meal-labels/assets/drumstick.png|/examples/meal-labels/assets/fish.png
+,#D9D9D9,stack:/examples/meal-labels/assets/drumstick.png|/examples/meal-labels/assets/fish.png
+,#D9D9D9,stack:/examples/meal-labels/assets/drumstick.png|/examples/meal-labels/assets/fish.png
+,#D9D9D9,stack:/examples/meal-labels/assets/drumstick.png|/examples/meal-labels/assets/fish.png
+,#D9D9D9,stack:/examples/meal-labels/assets/drumstick.png|/examples/meal-labels/assets/fish.png
